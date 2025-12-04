@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "632711479829",
+    "project_id": "civic-report-76d69",
+    "storage_bucket": "civic-report-76d69.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:632711479829:android:9f2d56ad9ceae395b4441c",
+        "android_client_info": {
+          "package_name": "com.example.civic_report"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDcIzZGY2yZCGhQNvNGMFWxTNS6OOX9V80"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
